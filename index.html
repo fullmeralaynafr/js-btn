@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Button Project</title>
+</head>
+<body>
+    <div class="container">
+        <img src="kitten.jpg" alt="cat">
+        <br><br><br>
+        <p class="instruction">
+            This project is inside a small container, you can click to add to the counter
+            or hold down the button to speed up the counter.
+        </p>
+        <br>
+        <h2 id="h22">Select Your Color! <span id="colorOutput"></span></h2>
+            <label for="redSlider">red:</label>
+            <input type="range" id="rangeRed" min="0" max="255">
+            <span id="redValue">0</span>
+            <br>
+            <label for="greenSlider">green:</label>
+            <input type="range" id="rangeGreen" min="0" max="255">
+            <span id="greenValue">0</span>
+            <br>
+            <label for="blueSlider">blue:</label>
+            <input type="range" id="rangeBlue" min="0" max="255">
+            <span id="blueValue">0</span>
+            <br>
+            <button id="button">Button</button>
+            <p>Clicks: <span id="clicks">0</span></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
